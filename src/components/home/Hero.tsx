@@ -58,17 +58,6 @@ export default function Hero() {
           >
             See the work
           </Link>
-          <span
-            className="t-hand inline-block whitespace-nowrap bg-butter text-ink"
-            style={{
-              padding: "0 10px",
-              borderRadius: 6,
-              fontSize: 22,
-              transform: "rotate(-3deg)",
-            }}
-          >
-            six things, all live
-          </span>
         </span>
 
         <Link to="#work" aria-label="Scroll to work" style={{ fontSize: 40, lineHeight: 0.8 }}>
